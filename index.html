@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Соколан Валерій, ІК-43">
+  <title>JS-завдання ЛР №4–5 — Соколан Валерій, ІК-43</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/console-mirror.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1>Завдання з JavaScript</h1>
+    <p>Соколан Валерій · ІК-43 · №17 у списку · ФІОТ ІСТ</p>
+    <nav>
+      <a href="#lr4">ЛР №4</a>
+      <a href="#lr5">ЛР №5</a>
+      <a href="https://github.com/nightweree/LR_IK-43_Sokolan" target="_blank">Код на GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="lr4" class="card">
+      <h2>ЛР №4. Основи JavaScript, масиви, функції</h2>
+      <p>Код: <a href="js/lesson-4.js" target="_blank">js/lesson-4.js</a>. Завдання 4–6 виконуються автоматично,
+         завдання з <code>prompt()</code> — за кнопками.</p>
+      <div class="buttons">
+        <button type="button" onclick="run(task1)">Завдання 1 — знак числа</button>
+        <button type="button" onclick="run(task2)">Завдання 2 — пора року</button>
+        <button type="button" onclick="run(task3)">Завдання 3 — Admin / User</button>
+        <button type="button" onclick="run(task7)">Завдання 7 — масив (вар. 7)</button>
+        <button type="button" onclick="run(task8)">Завдання 8 — двовимірний масив</button>
+      </div>
+      <h3>Console</h3>
+      <div class="console" id="console"></div>
+
+      <h3>Завдання 9 (варіант 7). Гістограма</h3>
+      <p>Введіть довільну кількість чисел — стовпці нормалізуються за максимальним значенням.</p>
+      <div class="hist">
+        <div class="hist-controls">
+          <div id="hist-fields"></div>
+          <div class="buttons">
+            <button type="button" id="hist-add">+ Додати поле</button>
+            <button type="button" id="hist-build">Побудувати</button>
+          </div>
+        </div>
+        <div>
+          <div class="hist-chart" id="hist-chart"></div>
+          <p class="hist-note" id="hist-note"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="lr5" class="card">
+      <h2>ЛР №5. Об'єкти, деструктуризація, callback, стрілочні функції</h2>
+      <p>Код: <a href="js/lesson-5.js" target="_blank">js/lesson-5.js</a>. Варіант 7, усі завдання виконуються автоматично.</p>
+      <h3>Console</h3>
+      <div class="console" id="console5"></div>
+    </section>
+  </main>
+
+  <footer class="bottom">&copy; 2026 Соколан Валерій, ІК-43</footer>
+
+  <script src="js/lesson-4.js"></script>
+  <script>window.__consoleTarget = 'console5';</script>
+  <script src="js/lesson-5.js"></script>
+  <script>
+    // виведення завдань ЛР4 (кнопки) — у перший блок Console
+    function run(task) {
+      window.__consoleTarget = 'console';
+      task();
+      window.__consoleTarget = 'console5';
+    }
+  </script>
+</body>
+</html>

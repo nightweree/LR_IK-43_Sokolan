@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Roboto, Arial, sans-serif; background: #eef2f7; color: #1f2937; line-height: 1.5; }
+.top { background: #1e293b; color: #f1f5f9; padding: 1.5rem 1rem; text-align: center; }
+.top h1 { margin: 0; }
+.top p { margin: .3rem 0 .8rem; opacity: .85; }
+.top nav { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.top a { color: #93c5fd; }
+main { max-width: 64rem; margin: 0 auto; padding: 1rem; }
+.card { background: #fff; border-radius: .75rem; padding: 1.25rem 1.5rem; margin: 1rem 0; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+.card h2 { margin-top: 0; color: #1d4ed8; }
+code { background: #eef2f7; padding: 0 .3em; border-radius: .25rem; }
+.buttons { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0; }
+button { border: 0; border-radius: .5rem; padding: .55rem 1rem; background: #2563eb; color: #fff; font: inherit; cursor: pointer; transition: background .2s; }
+button:hover { background: #1d4ed8; }
+.console { background: #0f172a; color: #e2e8f0; font-family: Consolas, "Courier New", monospace; font-size: .85rem; padding: .75rem 1rem; border-radius: .5rem; max-height: 22rem; overflow: auto; }
+.log-line { padding: .1rem 0; border-bottom: 1px solid rgba(255,255,255,.06); white-space: pre-wrap; word-break: break-word; }
+.log-line:first-letter { color: #fbbf24; }
+.hist { display: grid; grid-template-columns: 16rem 1fr; gap: 1.5rem; align-items: start; }
+.hist-row { display: flex; gap: .4rem; margin-bottom: .4rem; }
+.hist-row input { flex: 1; min-width: 0; padding: .45rem .6rem; border: 1px solid #cbd5e1; border-radius: .4rem; font: inherit; }
+.hist-remove { background: #ef4444; padding: .4rem .7rem; }
+.hist-chart { display: flex; align-items: flex-end; gap: .5rem; height: 16rem; padding: .5rem; border-left: 2px solid #94a3b8; border-bottom: 2px solid #94a3b8; }
+.hist-bar { position: relative; flex: 1; max-width: 4rem; height: var(--h); min-height: 2px; background: linear-gradient(#60a5fa, #2563eb); border-radius: .3rem .3rem 0 0; transition: height .5s ease; }
+.hist-value { position: absolute; top: -1.4rem; left: 0; right: 0; text-align: center; font-size: .8rem; font-weight: 600; }
+.hist-label { position: absolute; bottom: -1.5rem; left: 0; right: 0; text-align: center; font-size: .8rem; color: #64748b; }
+.hist-note { margin-top: 2rem; color: #475569; font-size: .9rem; }
+.bottom { text-align: center; padding: 1.5rem; color: #64748b; }
+@media (max-width: 700px) { .hist { grid-template-columns: 1fr; } }
